@@ -1,0 +1,111 @@
+@charset "utf-8";
+.p-box1{
+  position: relative;
+  overflow: hidden;
+}
+@media print, screen and (min-width: 751px) {
+  .p-box1 {
+    height: 40.65vw;
+  }
+}
+@media print, screen and (min-width:1240px) {
+  .p-box1 {
+    height: 500px;
+  }
+}
+@media screen and (max-width:750px) {
+  .p-box1 {
+    padding: 4vw;
+  }
+}
+
+.p-box1--bg {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  z-index: 3;
+}
+@media screen and (max-width:750px) {
+  .p-box1--bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}
+
+.p-box1--title {
+  color: #fff;
+  opacity: 0.6;
+  z-index: 100;
+}
+@media print, screen and (min-width: 751px) {
+  .p-box1--title {
+    position: absolute;
+    top: 30%;
+    left: 6%;
+    width: 50%;
+    font-size: 2rem;
+  }
+}
+@media screen and (max-width:750px) {
+  .p-box1--title {
+    position: relative;
+  }
+}
+
+.p-box1--txt {
+  color: #fff;
+  opacity: 0.6;
+  z-index: 100;
+}
+@media print, screen and (min-width: 751px) {
+  .p-box1--txt {
+    position: absolute;
+    top: 30%;
+    left: 45%;
+    width: 50%;
+  }
+}
+@media screen and (max-width:750px) {
+  .p-box1--txt {
+    position: relative;
+    padding-top: 0.5em;
+  }
+}
+.p-box2{
+  height: 16.26vw;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.p-box2--bg{
+  position: absolute;
+  top: -45px;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+}
+.p-box2--txt{
+  color: #fff;
+  z-index: 50;
+  opacity: 0.8;
+}
+@media print,screen and (min-width:751px){
+  .p-box2{
+  width: 50%;
+  height: 16.26vw;
+}
+}
+@media print,screen and (min-width:1230px){
+  .p-box2{
+    height: 200px;
+  }
+}
+
+@media screen and (max-width:750px){
+  .p-box2{
+    height: 30vw;;
+  }
+}

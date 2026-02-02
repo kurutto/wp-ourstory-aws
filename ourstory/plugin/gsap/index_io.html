@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <!--#include virtual="/ourstory/common/include/gtm.txt" --> 
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intersection Observer | Module</title>
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css">
+    <link rel="stylesheet" href="/ourstory/common/css/layout.css">
+    <link rel="stylesheet" href="/ourstory/common/css/object.css">
+  <link rel="stylesheet" href="/ourstory/module/intersection_observer/css/index.css">
+</head>
+<body>
+    <!-- header --> 
+    <!--#include virtual="/ourstory/common/include/header.txt" --> 
+    <!-- header end -->
+    <!-- breadcrumb --> 
+    <!--#include virtual="/ourstory/module/include/breadcrumb.txt" --> 
+    <!-- breadcrumb end -->
+    <div id="main">
+      <h2>Intersection Observer</h2>
+      <h3 class="c-title--3">実装</h3>
+      <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      <p class="fade-in">フェードインテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      <p class="fade-in">フェードインテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      <h3 class="c-title--3">実装の問題</h3>
+      <ul class="c-list--dot">
+        <li>ページ途中でリロードした時、ビューポート以上の交差していない要素は表示されない。そのため、リロードした時点のスクロール量を取得し、ビューポート以上に出現する要素に対して表示するためのクラスを指定している。</li>
+        <li>Edgeでは"threshold:1.0"にすると表示されなくなったため、rootMarginで調整。</li>
+        <li>IEはサポート外のため、Polyfillを使用している。<a href="https://github.com/w3c/IntersectionObserver">w3cで提供されていたものは現在削除されている</a>ため、<a href="https://github.com/GoogleChromeLabs/intersection-observer" target="_blank">GoogleChromeLabs</a>のものを使用。</li>
+      </ul>
+      <h3 class="c-title--3">参考サイト</h3>
+      <ul class="c-list--dot">
+        <li><a href="https://developer.mozilla.org/ja/docs/Web/API/Intersection_Observer_API" target="_blank">mdn web docs 交差オブザーバー API</a></li>
+        <li><a href="https://dotinstall.com/lessons/basic_javascript_intersection_observer" target="_blank">詳解JavaScript Intersection Observer API編</a></li>
+        <li><a href="https://blog.foresta.me/posts/dom_position_from_top/" target="_blank">HTML/JavaScriptでページ最上部からの位置を取得する方法</a></li>
+        <li><a href="https://github.com/GoogleChromeLabs/intersection-observer" target="_blank">GoogleChromeLabs/intersection-observer</a></li>
+        <li><a href="https://polyfill.io/v3/" target="_blank">Polyfill.io</a></li>
+      </ul>
+      <h3 class="c-title--3">検証環境</h3>
+      <h4 class="c-title--4">Desctop</h4>
+        <h5>Mac</h5>
+        <ul class="c-list--dot">
+          <li>chrome 111.0.5563.146</li>
+          <li>safari 16.4</li>
+        </ul>
+        <h5>Windows</h5>
+        <ul class="c-list--dot">
+          <li>chrome 111.0.5563.147</li>
+          <li>Edge 111.0.1661.62</li>
+          <li>IE11</li>
+        </ul>
+        <h4 class="c-title--4">Mobile</h4>
+        <h5>iPad</h5>
+        <ul class="c-list--dot">
+          <li>Safari 604.1</li>
+        </ul>
+        <h5>iPhone</h5>
+        <ul class="c-list--dot">
+          <li>Safari 604.1</li>
+          <li>Chrome 111.0.5563.101</li>
+        </ul>
+        <h5>Android</h5>
+        <ul class="c-list--dot">
+          <li>Chrome 81.0.4044.138</li>
+        </ul>
+    </main>
+    <!-- footer --> 
+    <!--#include virtual="/ourstory/common/include/footer.txt" --> 
+    <!-- footer end -->
+  <script src="/ourstory/common/js/base.js"></script>
+  <script src="/ourstory/plugin/gsap/js/index.js"></script>
+  <script src="/ourstory/plugin/gsap/js/intersection-observer.js"></script>
+</body>
+</html>

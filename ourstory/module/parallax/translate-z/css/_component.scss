@@ -1,0 +1,40 @@
+@charset "utf-8";
+@use "../../../../common/css/mixin/media" as *;
+.c-parallax-translate-z{
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  position: relative;
+  perspective: 200px;
+  .c-parallax-translate-z--150{
+    transform: translateZ(-150px) scale(1.75);
+  }
+  .c-parallax-translate-z--100{
+    transform: translateZ(-100px) scale(1.5);
+  }
+  .c-parallax-translate-z--0{
+    transform: translateZ(0);
+  }
+  @include media(pc) {
+    .c-parallax-translate-z--150\@pc{
+      transform: translateZ(-150px) scale(1.75);
+    }
+    .c-parallax-translate-z--100\@pc{
+      transform: translateZ(-100px) scale(1.5);
+    }
+    .c-parallax-translate-z--0\@pc{
+      transform: translateZ(0);
+    }
+  }
+  @include media(sp) {
+    .c-parallax-translate-z--150\@sp{
+      transform: translateZ(-150px) scale(1.75);
+    }
+    .c-parallax-translate-z--100\@sp{
+      transform: translateZ(-100px) scale(1.5);
+    }
+    .c-parallax-translate-z--0\@sp{
+      transform: translateZ(0);
+    }
+  }
+}

@@ -1,0 +1,238 @@
+@charset "utf-8";
+@use "../../mixin" as *;
+
+.c-title--2{
+  line-height: 1.6;
+  font-weight: 500;
+  color: rgba(37,47,55,1);
+  color: #252f37fe;
+  vertical-align: middle;
+  &:not(.-en){
+    font-size: calc(3.00578vw + 1.37283237rem);/*51=1240a+b,25=375a+b*/
+  }
+  &.-en{
+    font-size: calc(3.468208vw + 1.69942197rem);/*60=1240a+b,30=375a+b*/
+  }
+  &--middle{
+    vertical-align: middle;
+  }
+  &--base{
+    vertical-align: baseline;
+  }
+  &__sup{
+    font-size: 0.6em;
+  }
+  &__sup--block{
+    font-size: 0.6em;
+    display: block;
+    margin-top: -0.1em;
+  }
+  &__lang-en{
+    font-size: 1.17647059em;
+  }
+  &__lang-jp{
+    font-size: 0.85em;
+  }
+  @include media(pc) {
+    text-align: right;
+    margin-top: 8.06vw;
+  }
+  @include media(pc-l) {
+    margin-top: 100px;
+    line-height: 1.6;
+    &:not(.-en){
+      font-size: 5.1rem;
+    }
+    &.-en{
+      font-size: 6rem;
+    }
+  }
+  @include media(sp) {
+    margin-top: 9.5vw;
+    text-align: center;
+  }
+}
+.c-title--3{
+  padding-top: 0.5em;
+  padding-left: 0.1em;
+  border-top: solid 2px #dbdbdb;
+  color: rgba(37,47,55,1);
+  color: #252f37fe;
+  font-weight: 500;
+  font-size: calc(1.156069vw + 1.56647399rem);/*30=1240a+b,25=375a+b*/
+  margin-top: calc(4.624277vw + 32.6589595px);/*90=1240a+b,50=375a+b*/
+  + .c-title--4{
+    margin-top: 0;
+  }
+  @include media(pc) {
+    margin-bottom: 1.61vw;
+  }
+  @include media(pc-l) {
+    font-size: 3rem;
+    margin-top: 90px;
+    margin-bottom: 20px;
+  }
+  @include media(sp) {
+    margin-bottom: 2.62vw;
+    padding-top: 20px;
+  }
+}
+.c-title--4{
+  font-weight: 500;
+  color: rgba(37,47,55,1);
+  color: #252f37fe;
+  font-size: calc(0.635838vw + 1.51156069rem);/*23=1240a+b,18=375a+b*/
+  margin-top: calc(1.734104vw + 13.4971098px);/*35=1240a+b,20=375a+b*/
+  @include media(pc) {
+    margin-bottom: 10px;
+  }
+  @include media(pc-l) {
+    font-size: 2.3rem;
+    margin-top: 35px;
+  }
+  @include media(sp) {
+    margin-bottom: 1.87vw;
+  }
+}
+.c-title--5{
+  font-weight: 400;
+  @include media(pc) {
+    margin-top: 17px;
+    margin-bottom: 10px;
+  }
+  @include media(sp) {
+    margin-top: 4vw;
+    margin-bottom: 1.87vw;
+  }
+}
+.c-lead{
+  @include media(pc) {
+    text-align: right;
+    margin-left: auto;
+    margin-top: 2.42vw;
+    line-height: 1.7;
+  }
+  @include media(pc-l) {
+    margin-top: 30px;
+  }
+  @include media(sp) {
+    margin-top: 9.33vw;
+  }
+}
+.c-list--dot{
+  > li{
+    background: url(/ourstory/common/img/dot.png) left .8em no-repeat;
+    padding-left: 1em;
+    margin-left: 5px;
+    margin-bottom: 0.5em;
+    color: var(--txt-color-light);
+    a{
+      color: var(--txt-color-light);
+    }
+  }
+}
+.c-link-list{
+  > li{
+    position: relative;
+    margin-left: 5px;
+    padding-left: 20px;
+    margin-bottom: .5em;
+    &::before{
+      position: absolute;
+      top: 0.75em;
+      left: 1px;
+      content: "";
+      width: 5px;
+      height: 5px;
+      background-color: var(--link-hover-color);
+    }
+    a{
+      transition: color .3s ease-in;
+      &:hover{
+        color: var(--link-hover-color);
+      }
+    }
+  }
+}
+.c-button {
+  border: none;
+  background-color:var(--btn-bg);
+  padding: 10px 15px;
+  line-height: 1;
+  color: var(--btn-color);
+  transition: background-color .3s ease-in;
+}
+.c-button:hover {
+  background-color:var(--btn-hover-bg);
+}
+/***** table *****/
+.c-table-box{
+  width: 100%;
+  *{
+    box-sizing: border-box;
+  }
+  .c-table-box__head{
+    margin: 0;
+    background-color: rgba(37,47,55,1);
+    background-color: #252f37fe;
+    color: #fff;
+    font-weight: 500;
+    @include media(pc) {
+      padding: 5px 10px;
+      font-size: 1.6rem;
+    }
+    @include media(sp) {
+      padding: 5px 10px;
+      font-size: 1.4rem;
+    }
+  }
+  .c-table-box__tr{
+  display: table;
+  width: 100%;
+  }
+  > .c-table-box__tr{
+  border-bottom: solid 1px #ededed;
+  }
+  .c-table-box__td,
+  .c-table-box__th{
+    display: table-cell;
+    border-bottom: solid 1px #ededed;
+    margin: 0;
+    vertical-align: middle;
+    @include media(pc) {
+      padding: 10px 15px;
+      font-size: 1.6rem;
+    }
+    @include media(sp) {
+      padding: 7px 10px;
+      font-size: 1.4rem;
+    }
+    &.-w60{
+      width: 60%;
+    }
+    &.-w50{
+      width: 50%;
+    }
+    &.-w40{
+      width: 40%;
+    }
+    &.-w30{
+      width: 30%;
+    }
+    &.-w25{
+      width: 25%;
+    }
+    &.-w20{
+      width: 20%;
+    }
+    &.-w15{
+      width: 15%;
+    }
+    &.-w10{
+      width: 10%;
+    }
+    &.-w5{
+      width: 5%;
+    }
+  }
+}

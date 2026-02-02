@@ -1,0 +1,18 @@
+.c-show-more{
+  .c-show-more--body{
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows .5s ease-in-out, opacity 1s ease-in-out;
+    opacity: 0;
+    background-color: white;
+    .c-show-more--body-inner{
+      overflow: hidden;
+    }
+  }
+  &.is-open{
+    .c-show-more--body{
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+  }
+}

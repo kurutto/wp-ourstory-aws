@@ -1,0 +1,114 @@
+@charset "utf-8";
+@use "../../../../common/css/mixin/media" as *;
+@include media(pc) {
+  .c-tab-nav-pc--tabs {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    z-index: 5;
+  }
+  .c-tab-nav-pc--tab {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: var(--tab-bg);
+    color: var(--tab-color);
+    border-width: var(--tab-nav-border-width) var(--tab-nav-border-width) 0;
+    border-style: var(--tab-nav-border-style);
+    border-color: var(--tab-nav-border-color);
+    border-radius: var(--tab-nav-border-radius);
+    & + & {
+      margin-left: var(--tab-margin);
+    }
+    button {
+      display: block;
+      width: 100%;
+      height: 100%;
+      word-break: break-all;
+      text-align: center;
+      border: none;
+      padding: var(--tab-nav-padding);
+    }
+    &.is-current {
+      background-color: var(--bg-white);
+      color: var(--tab-current-color);
+    }
+  }
+  .c-tab-nav-pc--contents {
+    border-width: var(--tab-nav-border-width);
+    border-color: var(--tab-nav-border-color);
+    border-style: var(--tab-nav-border-style);
+    padding: var(--tab-contents-padding);
+    margin-top: var(--tab-contents-margin);
+    border-radius: var(--tab-contents-border-radius);
+  }
+  .c-tab-nav-pc--content {
+    display: none;
+    &.is-current {
+      display: block;
+    }
+  }
+}
+@include media(sp) {
+  .c-tab-nav-pc--change-btn {
+    border-radius: var(--change-btn-border-radius);
+    border-width: var(--change-btn-boder-width);
+    border-color: var(--change-btn-boder-color);
+    border-style: var(--change-btn-boder-style);
+    color: var(--change-btn-color);
+    button {
+      border: none;
+      display: block;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      padding: var(--tab-nav-padding-sp);
+    }
+  }
+  .c-tab-nav-pc--tabs-container {
+    position: relative;
+  }
+  .c-tab-nav-pc--tabs-wrap {
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.5s ease-in-out;
+    &.is-open {
+      grid-template-rows: 1fr;
+    }
+  }
+  .c-tab-nav-pc--tabs {
+    overflow: hidden;
+  }
+  .c-tab-nav-pc--tab {
+    background-color: var(--tab-bg);
+    color: var(--tab-color);
+    border-width: var(--tab-nav-border-width-sp);
+    border-style: var(--tab-nav-border-style-sp);
+    button {
+      display: block;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      border: none;
+      padding: var(--tab-nav-padding-sp);
+    }
+    &.is-current {
+      background-color: var(--bg-white);
+      color: var(--tab-current-color);
+    }
+  }
+  .c-tab-nav-pc--content {
+    display: none;
+    &.is-current {
+      display: block;
+    }
+  }
+}

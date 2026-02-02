@@ -1,0 +1,25 @@
+@charset "utf-8";
+@use "../mixin" as *;
+header{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 99;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(255, 255, 255,0.9);
+  @include media(pc-m) {
+    height: 100px;
+    padding: 0 15px 0 30px;
+  }
+  @include media(pc-s) {
+    height: 80px;
+    padding: 0 20px;
+  }
+  @include media(sp) {
+    height: 60px;
+    padding: 0 2.67vw;
+  }
+}

@@ -1,0 +1,171 @@
+@charset "utf-8";
+@use "../../mixin/media";
+
+@include media.media(pc) {
+  .u-sp-only{
+    display: none !important;
+  }
+  .u-pc-only{
+    display: block !important;
+  }
+  .u-text--left,
+  .u-text--left\@pc{
+    text-align: left !important;
+  }
+  .u-text--center,
+  .u-text--center\@pc{
+    text-align: center !important;
+  }
+  .u-text--right,
+  .u-text--right\@pc{
+    text-align: right !important;
+  }
+  .u-mt,
+  .u-mt\@pc{
+    margin-top: .5em;
+  }
+  .u-mt0,
+  .u-mt0\@pc{
+    margin-top: 0 !important;
+  }
+  .u-mt5,
+  .u-mt5\@pc{
+    margin-top: 5px !important;
+  }
+  .u-mt10,
+  .u-mt10\@pc{
+    margin-top: 10px !important;
+  }
+  .u-mt15,
+  .u-mt15\@pc{
+    margin-top: 15px !important;
+  }
+  .u-mt20,
+  .u-mt20\@pc{
+    margin-top: 20px !important;
+  }
+  .u-mt25,
+  .u-mt25\@pc{
+    margin-top: 25px !important;
+  }
+  .u-mt30,
+  .u-mt30\@pc{
+    margin-top: 30px !important;
+  }
+  .u-mb,
+  .u-mb\@pc{
+    margin-bottom: .5em;
+  }
+  .u-mb0,
+  .u-mb0\@pc{
+    margin-bottom: 0 !important;
+  }
+  .u-mb5,
+  .u-mb5\@pc{
+    margin-bottom: 5px !important;
+  }
+  .u-mb10,
+  .u-mb10\@pc{
+    margin-bottom: 10px !important;
+  }
+  .u-mb15,
+  .u-mb15\@pc{
+    margin-bottom: 15px !important;
+  }
+  .u-mb20,
+  .u-mb20\@pc{
+    margin-bottom: 20px !important;
+  }
+  .u-mb25,
+  .u-mb25\@pc{
+    margin-bottom: 25px !important;
+  }
+  .u-mb30,
+  .u-mb30\@pc{
+    margin-bottom: 30px !important;
+  }
+}
+@include media.media(sp) {
+  .u-sp-only{
+    display: inherit !important;
+  }
+  .u-pc-only{
+    display: none !important;
+  }
+  .u-text--left,
+  .u-text--left\@sp{
+    text-align: left !important;
+  }
+  .u-text--center,
+  .u-text--center\@sp{
+    text-align: center !important;
+  }
+  .u-text--right,
+  .u-text--right\@sp{
+    text-align: right !important;
+  }
+  .u-mt,
+  .u-mt\@sp{
+    margin-top: 1.87vw;
+  }
+  .u-mt0,
+  .u-mt0\@sp{
+    margin-top: 0 !important;
+  }
+  .u-mt5,
+  .u-mt5\@sp{
+    margin-top: 1.33vw !important;
+  }
+  .u-mt10,
+  .u-mt10\@sp{
+    margin-top: 1.67vw !important;
+  }
+  .u-mt15,
+  .u-mt15\@sp{
+    margin-top: 4vw !important;
+  }
+  .u-mt20,
+  .u-mt20\@sp{
+    margin-top: 5.33vw !important;
+  }
+  .u-mt25,
+  .u-mt25\@sp{
+    margin-top: 6.67vw !important;
+  }
+  .u-mt30,
+  .u-mt30\@sp{
+    margin-top: 8vw !important;
+  }
+  .u-mb,
+  .u-mb\@sp{
+    margin-bottom: 1.87vw;
+  }
+  .u-mb0,
+  .u-mb0\@sp{
+    margin-bottom: 0 !important;
+  }
+  .u-mb5,
+  .u-mb5\@sp{
+    margin-bottom: 1.33vw !important;
+  }
+  .u-mb10,
+  .u-mb10\@sp{
+    margin-bottom: 1.67vw !important;
+  }
+  .u-mb15,
+  .u-mb15\@sp{
+    margin-bottom: 4vw !important;
+  }
+  .u-mb20,
+  .u-mb20\@sp{
+    margin-bottom: 5.33vw !important;
+  }
+  .u-mb25,
+  .u-mb25\@sp{
+    margin-bottom: 6.67vw !important;
+  }
+  .u-mb30,
+  .u-mb30\@sp{
+    margin-bottom: 8vw !important;
+  }
+}

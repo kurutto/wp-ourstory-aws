@@ -1,0 +1,22 @@
+.c-show-more .c-show-more--body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s ease-in-out;
+}
+.c-show-more .c-show-more--body .c-show-more--body-inner {
+  overflow: hidden;
+}
+.c-show-more.is-open .c-show-more--body {
+  grid-template-rows: 1fr;
+}
+
+.p-open-btn {
+  display: block;
+  margin: 2em auto 0 auto;
+  width: 300px;
+  padding: 1em;
+  text-align: center;
+  border: none;
+  background-color: var(--btn-bg);
+  color: var(--btn-color);
+}/*# sourceMappingURL=index.css.map */

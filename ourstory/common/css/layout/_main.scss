@@ -1,0 +1,17 @@
+@use "../mixin" as *;
+main {
+  box-sizing: content-box;
+  max-width: 1200px;
+  padding-right: 1.61vw;
+  padding-left: 1.61vw;
+  margin-bottom: 50px;
+  margin-right: auto;
+  margin-left: auto;
+  padding-top: 100px;
+  @include media(pc-s) {
+    padding-top: 80px;
+  }
+  @include media(sp) {
+    padding-top: 70px;
+  }
+}

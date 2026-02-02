@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 1920 1174">
+  <defs>
+    <style>
+      .cls-1 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        stroke-width: 0px;
+      }
+
+      .cls-3 {
+        fill: #4a89a5;
+      }
+
+      .cls-4 {
+        fill: #59acb2;
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-2" y="94" width="1920" height="990"/>
+    </clipPath>
+  </defs>
+  <g id="_レイヤー_3" data-name=" レイヤー 3">
+    <g class="cls-1">
+      <g>
+        <path id="wave02" class="cls-4" d="M1807,123c-550,38-567.6,408.4-844.5,581.5-213.5,133.5-533.5,152.5-682.5,103.5S-6,689-81.5,503.5c-91.6-225-75.5,670.5-75.5,670.5h2222V116l-258,7Z"/>
+        <path id="wave01" class="cls-3" d="M2007,103c-152,5-384.3,21.5-562,133-271,170-256.1,448.3-618,569-246,82-465.6,13.5-576-31-154-62-226.3-149.4-290-239-128-180-170-234-170-234l-2,873,2208-1,10-1070Z"/>
+      </g>
+    </g>
+  </g>
+  <g id="splash">
+    <path id="splash03" class="cls-3" d="M599.6,786.1c4.4-7.8,4.4-15.5,3-25.2-3.6-23.9,23.3-21.9,16-3.8-3.7,9-9.5,17.5-18.9,29h0Z"/>
+    <path id="splash02" class="cls-3" d="M517.8,802.6c-8.2-3.6-12.9-9.7-17.6-18.2-11.6-21.2-31.8-3.3-15,6.7,8.4,5,18.1,8.2,32.6,11.5h0Z"/>
+    <path id="splash01" class="cls-3" d="M635.3,763c6.6-7,9-14.7,10.6-24.5,3.9-24.3,29-17.9,16.4-1.1-6.3,8.3-14.4,15.8-27,25.6h0Z"/>
+  </g>
+</svg>

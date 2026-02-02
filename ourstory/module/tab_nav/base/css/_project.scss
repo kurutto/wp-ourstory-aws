@@ -1,0 +1,16 @@
+@charset "utf-8";
+@use "../../../../common/css/mixin/media" as *;
+:root {
+  --tab-bg: var(--btn-bg);
+  --tab-color: var(--btn-color);
+  --tab-current-color: var(--txt-color-exlight);
+  --tab-margin: 5px;
+  --tab-nav-padding: 17px;
+  --tab-nav-border-color: var(--btn-bg);
+  --tab-nav-border-radius: 10px 10px 0 0;
+  --tab-nav-border-width: 1px;
+  --tab-nav-border-style: solid;
+  --tab-contents-margin: calc((-1) * var(--tab-nav-border-width));
+  --tab-contents-padding: 1px 3% 3.5%;
+  --tab-contents-border-radius: 0 0 10px 10px;
+}

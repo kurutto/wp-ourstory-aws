@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <!--#include virtual="/ourstory/common/include/gtm.txt" --> 
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <title>Modal - bubbling利用 | Module</title>
+  <meta name="description" content="JavaScriptのbubblingを利用したモーダルウィンドウを実装しました。">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css">
+    <link rel="stylesheet" href="/ourstory/common/css/layout.css">
+    <link rel="stylesheet" href="/ourstory/common/css/object.css">
+  <link rel="stylesheet" href="/ourstory/module/modal_bubbling/css/index.css">
+  <link rel="icon" href="/ourstory/common/img/favicon.ico">
+</head>
+<body class="module">
+  <!-- Google Tag Manager (noscript) -->
+  <!--#include virtual="/ourstory/common/include/gtm_noscript.txt" --> 
+  <!-- End Google Tag Manager (noscript) -->
+    <!-- header --> 
+    <!--#include virtual="/ourstory/common/include/header.txt" --> 
+    <!-- header end -->
+    <main>
+      <h2 class="c-title--2 -en">Modal <small><span>- bubbling</span></small></h2>
+      <p class="c-lead">class,moduleを使用して作成しています。<br>イベント伝播のバブリングを利用し、<a href="/ourstory/module/modal/">「Modal」</a><br class="pc-only">のパフォーマンスを上げています。</p>
+      <h3 class="c-title--3">実装</h3>
+      <ul class="modal-btn">
+        <li data-modal="#modal01">モーダル1</li>
+        <li data-modal="#modal02">モーダル2</li>
+      </ul>
+      <div class="modal-box" id="modal01">
+        <h2 class="c-title--4 u-text--center">モーダル1</h2>
+        <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      </div>
+      <div class="modal-box" id="modal02">
+        <h2 class="c-title--4 u-text--center">モーダル2</h2>
+        <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      </div>
+      <h3 class="c-title--3">実装の問題</h3>
+      <ul class="c-list--dot">
+        <li>IE11では非対応のfor of,class,moduleを使用しているため機能しない。</li>
+      </ul>
+      <h3 class="c-title--3">検証環境</h3>
+
+      <div class="c-grid -gutters -col--2@pc -col--1@sp">
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Desctop</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Mac</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.146</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">safari 16.4</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Windows</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.147</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Edge 111.0.1661.62</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">IE11</div>
+                <div class="c-table-box__td -w10 u-text--center">×</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Mobile</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPad</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPhone</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 111.0.5563.101</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Android</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 81.0.4044.138</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="overlay"></div>
+    </main>
+    <!-- footer -->
+    <!--#include virtual="/ourstory/common/include/footer.txt" --> 
+    <!-- footer end -->
+  <script src="/ourstory/common/js/base.js"></script>
+  <script type="module" src="/ourstory/module/modal_bubbling/js/index.js"></script>
+</body>
+</html>

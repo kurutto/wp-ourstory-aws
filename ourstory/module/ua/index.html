@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <!--#include virtual="/ourstory/common/include/gtm.txt" --> 
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Agent判定 | Module</title>
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css">
+    <link rel="stylesheet" href="/ourstory/common/css/layout.css">
+    <link rel="stylesheet" href="/ourstory/common/css/object.css">
+  <link rel="stylesheet" href="/ourstory/module/ua/css/index.css">
+  <link rel="icon" href="/ourstory/common/img/favicon.ico">
+</head>
+<body class="module">
+  <!-- Google Tag Manager (noscript) -->
+  <!--#include virtual="/ourstory/common/include/gtm_noscript.txt" --> 
+  <!-- End Google Tag Manager (noscript) -->
+  <div id="stage">
+    <!-- header --> 
+    <!--#include virtual="/ourstory/common/include/header.txt" --> 
+    <!-- header end --> 
+    <main>
+      <h2 class="c-title--2 -en"><span>User Agent </span><span class="c-title--2__lang-jp">判定</span></h2>
+      <p class="c-lead">使用されているユーザーエージェントの判定を行います。</p>
+      <h3 class="c-title--3">実装</h3>
+      <p>お使いのデバイスは<span id="device"></span>です。ブラウザは<span id="browser"></span>です。</p>
+      <p class="u-mt">UA:<span id="ua"></span></p>
+      <h3 class="c-title--3">参考サイト</h3>
+      <ul class="c-link-list">
+        <li><a href="http://www.openspc2.org/userAgent/" target="_blank">userAgent（ユーザーエージェント一覧）</a></li>
+        <li><a href="https://useragent.doratool.com/" target="_blank">UserAgent確認</a></li>
+        <li><a href="https://zenn.dev/kecy/articles/f51851e42c4243" target="_blank">2021年版 主要なアプリ内ブラウザのUserAgentを調べてみた &amp; 判定を実装してみた</a></li>
+        <li><a href="https://developers-jp.googleblog.com/2020/10/ios-chrome-pc.html" target="_blank">Google Developers - iOS 版 Chrome で PC 用サイトをリクエストする際のユーザー エージェントの変更について</a></li>
+        <li><a href="https://support.r-cms.jp/help/detail/id=715" target="_blank">PC、タブレット、スマートフォンの判別方法</a></li>
+      </ul>
+      <h3 class="c-title--3">実装の問題</h3>
+      <p>userAgentのルールに変化があった場合はその都度修正する必要がある。</p>
+      <h3 class="c-title--3">検証環境</h3>
+
+      <div class="c-grid -gutters -col--2@pc -col--1@sp">
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Desctop</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Mac</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.146</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">safari 16.4</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Windows</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.147</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Edge 111.0.1661.62</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">IE11</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Mobile</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPad</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPhone</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 111.0.5563.101</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Android</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 81.0.4044.138</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="overlay"></main>
+    <!-- footer --> 
+    <!--#include virtual="/ourstory/common/include/footer.txt" --> 
+    <!-- footer end -->
+  <script src="/ourstory/common/js/base.js"></script>
+  <script src="/ourstory/module/ua/js/index.js"></script>
+</body>
+</html>

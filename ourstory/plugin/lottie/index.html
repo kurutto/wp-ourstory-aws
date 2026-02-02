@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <!--#include virtual="/ourstory/common/include/gtm.txt" --> 
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <meta name="description" content="GSAPを使用してアニメーショを実装しました。">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lottie | Plugin</title>
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css">
+    <link rel="stylesheet" href="/ourstory/common/css/layout.css">
+    <link rel="stylesheet" href="/ourstory/common/css/object.css">
+  <link rel="stylesheet" href="/ourstory/plugin/lottie/css/index.css">
+  <link rel="icon" href="/ourstory/common/img/favicon.ico">
+</head>
+<body class="plugin">
+  <!-- Google Tag Manager (noscript) -->
+  <!--#include virtual="/ourstory/common/include/gtm_noscript.txt" --> 
+  <!-- End Google Tag Manager (noscript) -->
+    <!-- header --> 
+    <!--#include virtual="/ourstory/common/include/header.txt" --> 
+    <!-- header end -->
+    <main>
+      <h2 class="c-title--2 -en">Lottie</h2>
+      <p class="c-lead">Lottieを使用してアニメーションを実装しました。<br class="pc-only">Adobe After Effect 等のソフトでアニメーションを作成<br class="pc-only">したのを、jsonデータで書き出し→サイト埋込という方法<br class="pc-only">なので、デザイナーが動きを決められる利点があります。</p>
+      <h3 class="c-title--3">実装</h3>
+      <div id="lottie-outer">
+        <div id="lottie"></div>
+      </div>
+      <h3 class="c-title--3">参考サイト</h3>
+      <ul class="c-link-list">
+        <li><a href="https://ics.media/entry/230928/" target="_blank">最新版！ Lottieアニメーションの作り方 - After Effects編</a></li>
+        <li><a href="https://photoshopvip.net/121220" target="_blank">WebアニメーションはLottieがオススメ！基本の使い方完全ガイド【2020年版】</a></li>
+        <li><a href="https://www.youtube.com/watch?v=1dfuuTuE7B4&t=43s" target="_blank">【AfterEffects入門編】流れる線のシェイプアニメーション</a></li>
+      </ul>
+      <h3 class="c-title--3">実装の問題</h3>
+      <ul class="c-list--dot">
+        <li>IE11でsvgのレンダリングがおかしくなる（height:100%;width:100%;指定でheightを優先している）ので、スタイルでの調整が必要。</li>
+      </ul>
+      <h3 class="c-title--3">検証環境</h3>
+      <div class="c-grid -gutters -col--2@pc -col--1@sp">
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Desctop</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Mac</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.146</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">safari 16.4</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Windows</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.147</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Edge 111.0.1661.62</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">IE11</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Mobile</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPad</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPhone</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 111.0.5563.101</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Android</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 81.0.4044.138</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- footer --> 
+    <!--#include virtual="/ourstory/common/include/footer.txt" --> 
+    <!-- footer end -->
+  <script src="/ourstory/common/js/base.js"></script>
+  <script src="js/lottie.min.js"></script>
+  <script src="js/intersection-observer.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

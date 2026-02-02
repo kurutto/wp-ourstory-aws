@@ -1,0 +1,119 @@
+@charset "utf-8";
+.c-modal__btn {
+  display: flex;
+  justify-content: center;
+}
+.c-modal__btn li a {
+  display: block;
+  padding: 10px 25px;
+  background-color: var(--btn-bg);
+  color: #fff;
+  transition: background-color 0.3s ease-in;
+}
+.c-modal__btn li a:hover {
+  background-color: var(--btn-hover-bg);
+}
+.c-modal__box {
+  display: none;
+  box-sizing: border-box;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  aspect-ratio: 16/9;
+  max-width: 800px;
+}
+.c-modal__box.modal-open {
+  display: block;
+  animation: appearModal 0.3s ease-in;
+  z-index: 200;
+}
+.c-modal__box iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.c-youtube__box__poster {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  cursor: pointer;
+}
+.c-youtube__box__poster img {
+  width: 100%;
+  height: 100%;
+}
+.c-modal__box #c-modal__close {
+  position: absolute;
+  top: -5rem;
+  right: 0;
+  cursor: pointer;
+  color: #fff;
+  transition: background-color 0.3s ease-in;
+  font-size: 5rem;
+  line-height: 1;
+  font-weight: 900;
+}
+#c-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  z-index: 150;
+}
+#c-overlay.modal-open {
+  display: block;
+  animation: appearOverlay 0.3s ease-in forwards;
+}
+main .c-modal__box h2 {
+  margin-top: 0;
+}
+@keyframes appearModal {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes appearOverlay {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0.7;
+  }
+}
+@media print, screen and (min-width: 751px) {
+  .c-modal__btn li + li {
+    margin-left: 15px;
+  }
+  .c-modal__btn li a {
+    padding: 10px 35px;
+  }
+  .c-modal__box {
+    width: 70%;
+  }
+}
+@media screen and (max-width: 750px) {
+  main .c-modal__btn {
+    margin-top: 5.33vw;
+  }
+  .c-modal__btn li + li {
+    margin-left: 10px;
+  }
+  .c-modal__btn li a {
+    padding: 5px 25px;
+  }
+  .c-modal__box {
+    width: 90%;
+  }
+}

@@ -1,0 +1,54 @@
+@charset "utf-8";
+@use "../../../../common/css/mixin/media" as *;
+.p-box{
+  @include media(pc) {
+    height: 40.65vw;
+  }
+  @include media(pc-l) {
+    height: 500px
+  }
+  @include media(sp) {
+    padding: 4vw;
+  }
+}
+.p-bg{
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  z-index: 3;
+  @include media(sp) {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}
+.p-title{
+  color: #fff;
+  opacity: 0.6;
+  z-index: 100;
+  @include media(pc) {
+    position: absolute;
+    top: 30%;
+    left: 6%;
+    width: 50%;
+    font-size: 2rem;
+  }
+  @include media(sp) {
+    position: relative;
+  }
+}
+.p-txt{
+  color: #fff;
+  opacity: 0.6;
+  z-index: 100;
+  @include media(pc) {
+    position: absolute;
+    top: 24%;
+    left: 50%;
+    width: 50%;
+  }
+  @include media(sp) {
+    position: relative;
+    padding-top: 0.5em;
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "title":"Plugin",
+  "plugins":[
+    {
+      "title":"Lottie",
+      "link":"/ourstory/plugin/lottie/"
+    },
+    {
+      "title":"GSAP",
+      "link":"/ourstory/plugin/gsap/"
+    }
+  ]
+}

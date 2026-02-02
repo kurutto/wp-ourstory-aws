@@ -1,0 +1,134 @@
+@media print, screen and (min-width: 751px) {
+  .c-tab-nav-pc--tabs {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    z-index: 5;
+  }
+  .c-tab-nav-pc--tab {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: var(--tab-bg);
+    color: var(--tab-color);
+    border-width: var(--tab-nav-border-width) var(--tab-nav-border-width) 0;
+    border-style: var(--tab-nav-border-style);
+    border-color: var(--tab-nav-border-color);
+    border-radius: var(--tab-nav-border-radius);
+  }
+  .c-tab-nav-pc--tab + .c-tab-nav-pc--tab {
+    margin-left: var(--tab-margin);
+  }
+  .c-tab-nav-pc--tab button {
+    display: block;
+    width: 100%;
+    height: 100%;
+    word-break: break-all;
+    text-align: center;
+    border: none;
+    padding: var(--tab-nav-padding);
+  }
+  .c-tab-nav-pc--tab.is-current {
+    background-color: var(--bg-white);
+    color: var(--tab-current-color);
+  }
+  .c-tab-nav-pc--contents {
+    border-width: var(--tab-nav-border-width);
+    border-color: var(--tab-nav-border-color);
+    border-style: var(--tab-nav-border-style);
+    padding: var(--tab-contents-padding);
+    margin-top: var(--tab-contents-margin);
+    border-radius: var(--tab-contents-border-radius);
+  }
+  .c-tab-nav-pc--content {
+    display: none;
+  }
+  .c-tab-nav-pc--content.is-current {
+    display: block;
+  }
+}
+@media screen and (max-width: 750px) {
+  .c-tab-nav-pc--change-btn {
+    border-radius: var(--change-btn-border-radius);
+    border-width: var(--change-btn-border-width);
+    border-color: var(--change-btn-border-color);
+    border-style: var(--change-btn-border-style);
+    color: var(--change-btn-color);
+  }
+  .c-tab-nav-pc--change-btn button {
+    border: none;
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    padding: var(--tab-nav-padding-sp);
+  }
+  .c-tab-nav-pc--tabs-container {
+    position: relative;
+  }
+  .c-tab-nav-pc--tabs-wrap {
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.5s ease-in-out;
+  }
+  .c-tab-nav-pc--tabs-wrap.is-open {
+    grid-template-rows: 1fr;
+  }
+  .c-tab-nav-pc--tabs {
+    overflow: hidden;
+  }
+  .c-tab-nav-pc--tab {
+    background-color: var(--tab-bg);
+    color: var(--tab-color);
+    border-width: var(--tab-nav-border-width-sp);
+    border-style: var(--tab-nav-border-style-sp);
+  }
+  .c-tab-nav-pc--tab button {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    border: none;
+    padding: var(--tab-nav-padding-sp);
+  }
+  .c-tab-nav-pc--tab.is-current {
+    background-color: var(--bg-white);
+    color: var(--tab-current-color);
+  }
+  .c-tab-nav-pc--content {
+    display: none;
+  }
+  .c-tab-nav-pc--content.is-current {
+    display: block;
+  }
+}
+:root {
+  --tab-bg: var(--btn-bg);
+  --tab-color: var(--btn-color);
+  --tab-current-color: var(--txt-color-exlight);
+  --tab-margin: 5px;
+  --tab-nav-padding: 17px;
+  --tab-nav-padding-sp: 15px 10px;
+  --tab-nav-border-color: var(--btn-bg);
+  --tab-nav-border-radius: 10px 10px 0 0;
+  --tab-nav-border-width: 1px;
+  --tab-nav-border-style: solid;
+  --tab-nav-border-width-sp: 0 0 1px;
+  --tab-nav-border-style-sp: dotted;
+  --tab-contents-margin: calc((-1) * var(--tab-nav-border-width));
+  --tab-contents-padding: 1px 3% 3.5%;
+  --tab-contents-border-radius: 0 0 10px 10px;
+  --change-btn-border-radius: 5px;
+  --change-btn-border-width: 1px;
+  --change-btn-border-color: var(--btn-bg);
+  --change-btn-border-style: solid;
+  --change-btn-color: inherit;
+} /*# sourceMappingURL=index.css.map */

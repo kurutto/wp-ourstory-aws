@@ -1,0 +1,4 @@
+<IfModule mod_include.c>
+  AddType text/html .html 
+  AddOutputFilter INCLUDES .html
+</IfModule>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <!--#include virtual="/ourstory/common/include/gtm.txt" --> 
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <title>Modal設置 | YouTube | Practice</title>
+  <meta name="description" content="YouTubeAPIを利用してモーダルにYouTubeを設置します。">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css">
+    <link rel="stylesheet" href="/ourstory/common/css/layout.css">
+    <link rel="stylesheet" href="/ourstory/common/css/object.css">
+  <link rel="stylesheet" href="/ourstory/practice/youtube/modal/css/index.css">
+  <link rel="icon" href="/ourstory/common/img/favicon.ico">
+  <script>
+    var ytData =[
+      {
+        id : 'M7lc1UVf-VE',
+        area : 'youtube01'
+      },
+      {
+        id : 'l0GN40EL1VU',
+        area : 'youtube02'
+      }
+    ];
+  </script>
+</head>
+<body class="practice">
+  <!-- Google Tag Manager (noscript) -->
+  <!--#include virtual="/ourstory/common/include/gtm_noscript.txt" --> 
+  <!-- End Google Tag Manager (noscript) -->
+    <!-- header --> 
+    <!--#include virtual="/ourstory/common/include/header.txt" --> 
+    <!-- header end -->
+    <main>
+      <h2 class="c-title--2 -en">YouTube <small>- Modal<span class="jp">設置</span></small></h2>
+      <p class="c-lead">iframe組み込みのYouTubeAPIによる、<br class="pc-only">YouTube動画モーダル設置（ポスター表示有）の<br class="pc-only">実装例です。モーダルにモジュールを使用して<br class="pc-only">いるため、IE11では動作しません。</p>
+      <h3 class="c-title--3">実装</h3>
+      <ul class="modal-btn">
+        <li data-modal="#modal01">モーダル1</li>
+        <li data-modal="#modal02">モーダル2</li>
+      </ul>
+      <div class="modal-box" id="modal01">
+        <div class="youtube">
+          <p class="youtube-poster"><img src="/ourstory/practice/youtube/img/poster.png" alt=""></p>
+          <div class="youtube-box">
+            <div id="youtube01"></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-box" id="modal02">
+        <div class="youtube">
+          <p class="youtube-poster"><img src="/ourstory/practice/youtube/img/poster.png" alt=""></p>
+          <div class="youtube-box">
+            <div id="youtube02"></div>
+          </div>
+        </div>
+      </div>
+      
+      <h3 class="c-title--3">参考サイト</h3>
+      <ul class="c-link-list">
+        <li><a href="https://developers.google.com/youtube/iframe_api_reference?hl=ja" target="_blank">iframe 組み込みの YouTube Player API リファレンス</a></li>
+        <li><a href="https://developers.google.com/youtube/player_parameters.html?playerVersion=HTML5&hl=ja#Parameters" target="_blank">YouTube 埋め込みプレーヤーとプレーヤーのパラメータ - サポートされるパラメータ</a></li>
+        <li><a href="https://www.neko-it.com/blog/4536.html" target="_blank">YouTube Player APIによりページ内複数動画のうち一つだけ再生させる</a></li>
+      </ul>
+      <h3 class="c-title--3">検証環境</h3>
+      <div class="c-grid -gutters -col--2@pc -col--1@sp">
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Desctop</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Mac</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.146</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">safari 16.4</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Windows</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.147</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Edge 111.0.1661.62</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">IE11</div>
+                <div class="c-table-box__td -w10 u-text--center">×</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Mobile</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPad</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPhone</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 111.0.5563.101</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Android</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 81.0.4044.138</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="overlay"></main>
+    <!-- footer --> 
+    <!--#include virtual="/ourstory/common/include/footer.txt" --> 
+    <!-- footer end -->
+  <script src="/ourstory/common/js/base.js"></script>
+  <script src="/ourstory/practice/youtube/modal/js/index.js"></script>
+  <script type="module" src="/ourstory/practice/youtube/modal/js/modal.js"></script>
+</body>
+</html>

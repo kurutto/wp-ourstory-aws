@@ -1,0 +1,108 @@
+@charset "utf-8";
+
+.parallax-box1{
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  position: relative;
+  perspective: 200px;
+}
+.parallax-box1 .parallax-tit1{
+  color: #fff;
+  z-index: 100;
+  opacity: 0.6;
+}
+.parallax-box1 .parallax-txt1{
+  color: #fff;
+  z-index: 100;
+  opacity: 0.6;
+}
+.parallax-box1 .parallax-bg1{
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  transform: translateZ(-150px) scale(1.75);
+  z-index: 3;
+}
+.parallax-box1 .parallax-bg1 img{
+  width: 100%;
+}
+.parallax-item-container{
+  height: 16.26vw;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.parallax-item{
+  position: absolute;
+  top: -45px;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+}
+.parallax-item img{
+  width: 100%;
+}
+.txt{
+  color: #fff;
+  z-index: 50;
+  opacity: 0.8;
+}
+@media print,screen and (min-width:751px){
+.parallax-box1{
+  height: 40.65vw;
+}
+.parallax-box1 .parallax-tit1{
+  position: absolute;
+  top: 30%;
+  left: 6%;
+  transform: translateZ(0);
+  width: 50%;
+  font-size: 2rem;
+}
+.parallax-box1 .parallax-txt1{
+  position: absolute;
+  top: 24%;
+  left: 50%;
+  transform: translateZ(-100px) scale(1.5);
+  width: 50%;
+}
+.parallax-item-container{
+  width: 50%;
+  height: 16.26vw;
+}
+}
+@media print,screen and (min-width:1230px){
+  .parallax-box1{
+    height: 500px;
+  }
+  .parallax-item-container{
+    height: 200px;
+  }
+}
+
+@media screen and (max-width:750px){
+
+  .parallax-box1{
+    padding: 4vw;
+  }
+  .parallax-box1 .parallax-bg1{
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  .parallax-box1 .parallax-tit1{
+    position: relative;
+    transform: translateZ(0);
+  }
+  .parallax-box1 .parallax-txt1{
+    position: relative;
+    transform: translateZ(0);
+    padding-top: 0.5em;
+  }
+  .parallax-item-container{
+    height: 30vw;;
+  }
+}

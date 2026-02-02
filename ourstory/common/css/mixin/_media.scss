@@ -1,0 +1,14 @@
+$breakpoints: (
+    'pc': 'print, screen and (min-width: 751px)',
+    'pc-l': 'print,screen and (min-width:1240px)',
+    'pc-m': 'print,screen and (min-width:961px)',
+    'pc-s': 'print,screen and (max-width:960px)',
+    'sp': 'screen and (max-width:750px)',
+    'sp-m': 'screen and (max-width:500px)'
+) !default;
+
+@mixin media($breakpoint) {
+    @media #{map-get($breakpoints, $breakpoint)} {
+        @content;
+    }
+}

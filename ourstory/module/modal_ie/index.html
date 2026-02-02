@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <!--#include virtual="/ourstory/common/include/gtm.txt" --> 
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <title>Modal - IE11対応 | Module</title>
+  <meta name="description" content="IE11に対応したモーダルウィンドウを実装しました。">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css">
+    <link rel="stylesheet" href="/ourstory/common/css/layout.css">
+    <link rel="stylesheet" href="/ourstory/common/css/object.css">
+  <link rel="stylesheet" href="/ourstory/module/modal_ie/css/index.css">
+  <link rel="icon" href="/ourstory/common/img/favicon.ico">
+</head>
+<body>
+  <div id="stage">
+    <!-- header --> 
+    <!--#include virtual="/ourstory/common/include/header.txt" --> 
+    <!-- header end --> 
+    <main>
+      <h2 class="c-title--2">Modal - IE11対応</h2>
+      <p class="c-lead">IE11に対応したModalウィンドウです。</p>
+      <h3 class="c-title--3">実装</h3>
+      <ul class="modal-btn">
+        <li><a href="#modal01" class="modal-link">モーダル1</a></li>
+        <li><a href="#modal02" class="modal-link">モーダル2</a></li>
+      </ul>
+      <div class="modal-box" id="modal01">
+        <h2 class="c-title--2">モーダル1</h2>
+        <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      </div>
+      <div class="modal-box" id="modal02">
+        <h2 class="c-title--2">モーダル2</h2>
+        <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+      </div>
+      <h3 class="c-title--3">実装の問題</h3>
+      <ul class="c-list--dot">
+        <li>IE11では非対応のfor of(let),class,moduleを使用しているため機能しない。</li>
+      </ul>
+      <h3 class="c-title--3">検証環境</h3>
+      <h4 class="c-title--4">Desctop</h4>
+        <h5>Mac</h5>
+        <ul class="c-list--dot">
+          <li>chrome 111.0.5563.146</li>
+          <li>safari 16.4</li>
+        </ul>
+        <h5>Windows</h5>
+        <ul class="c-list--dot">
+          <li>chrome 111.0.5563.147</li>
+          <li>Edge 111.0.1661.62</li>
+          <li>IE11 ×</li>
+        </ul>
+        <h4 class="c-title--4">Mobile</h4>
+        <h5>iPad</h5>
+        <ul class="c-list--dot">
+          <li>Safari 604.1</li>
+        </ul>
+        <h5>iPhone</h5>
+        <ul class="c-list--dot">
+          <li>Safari 604.1</li>
+          <li>Chrome 111.0.5563.101</li>
+        </ul>
+        <h5>Android</h5>
+        <ul class="c-list--dot">
+          <li>Chrome 81.0.4044.138</li>
+        </ul>
+    </div>
+    <div id="overlay"></main>
+    <!-- footer --> 
+    <!--#include virtual="/ourstory/common/include/footer.txt" --> 
+    <!-- footer end -->
+  <script src="/ourstory/common/js/base.js"></script>
+  <script src="/ourstory/module/modal_ie/js/index.js"></script>
+</body>
+</html>

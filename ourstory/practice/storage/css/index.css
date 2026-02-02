@@ -1,0 +1,22 @@
+@charset "utf-8";
+#login-area.hide{
+  display: none;
+}
+#login-contents{
+  display: none;
+}
+#login-contents.appear{
+  display: block;
+  animation: apear 0.3s ease-in forwards;
+}
+#error{
+  color: brown;
+}
+@keyframes apear{
+  0%{
+    opacity: 0;
+  }
+  100%{
+    opacity: 1;;
+  }
+}

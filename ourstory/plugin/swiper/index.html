@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <!--#include virtual="/ourstory/common/include/gtm.txt" --> 
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <meta name="description" content="Swiperを使用してスライダーを実装しました。">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swiper | Plugin</title>
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css">
+    <link rel="stylesheet" href="/ourstory/common/css/layout.css">
+    <link rel="stylesheet" href="/ourstory/common/css/object.css">
+  <link rel="stylesheet" href="/ourstory/plugin/swiper/css/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="/ourstory/plugin/swiper/css/index.css">
+  <link rel="icon" href="/ourstory/common/img/favicon.ico">
+</head>
+<body>
+    <!-- header --> 
+    <!--#include virtual="/ourstory/common/include/header.txt" --> 
+    <!-- header end -->
+    <!-- header --> 
+    <!--#include virtual="/ourstory/plugin/include/breadcrumb.txt" --> 
+    <!-- header end -->
+    <div id="main">
+      <h2>Swiper</h2>
+      <p class="c-lead">Swiperを利用してスライダーを実装しました。<br>スライダーのプラグインは色々ありますが、jsのみで動くものを選んでいます。<br>画像はphotoACのものを使用しています。</p>
+      <h3 class="c-title--3">実装</h3>
+      <h4 class="c-title--4">画像/動画混在パターン</h4>
+      <p>画像と動画が混在するパターンを作成しました。<br>主に次の設定をjsで加えています。</p>
+      <ul class="c-list--dot">
+        <li>動画は再生が終了してから次のスライドに遷移</li>
+        <li>ウィンドウサイズ750pxでvideoをスマホ版とパソコン版で切り替え</li>
+        <li>動画再生時にウィンドウサイズを変更した場合は、スライダー遷移の残り時間と動画の残り再生時間を同じに</li>
+      </ul>
+      <p>また、centeredSlides:true,loop:trueにすると、スライダー要素3つ以下の時に不具合が生じます</p>
+      <h5>余白部分可動</h5>
+      <div class="swiper swiper1 mt10">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide img-item"><img src="/ourstory/plugin/swiper/img/img02.jpg" alt=""></div>
+          <div class="swiper-slide img-item"><img src="/ourstory/plugin/swiper/img/img01.jpg" alt=""></div>
+          <div class="swiper-slide img-item"><img src="/ourstory/plugin/swiper/img/img03.jpg" alt=""></div>
+          <div class="swiper-slide video-item switch-video"><video src="/ourstory/plugin/swiper/img/movie_pc.mp4" playsinline muted></video></div>
+        </div>
+        <!-- pagination -->
+        <div class="swiper-pagination"></div>
+        <!-- navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+      <h5>余白部分固定</h5>
+      <p>画像と動画で異なる余白の幅指定をcssカスタムプロパティを使用して行なっています。<br>また、次の設定をjsに加えています。</p>
+      <ul class="c-list--dot">
+        <li>ウィンドウ内に現れたらスライドを開始</li>
+      </ul>
+      <p>scrollイベントではなくIntersectionObserverを使用しているため、「ウィンドウから外れたらスライドを停止」が難しく、模索中です。</p>
+      <div class="swiper swiper2 mt15 swiper-scroll-start">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide img-item"><img src="/ourstory/plugin/swiper/img/img02.jpg" alt=""></div>
+          <div class="swiper-slide img-item"><img src="/ourstory/plugin/swiper/img/img01.jpg" alt=""></div>
+          <div class="swiper-slide img-item"><img src="/ourstory/plugin/swiper/img/img03.jpg" alt=""></div>
+          <div class="swiper-slide video-item switch-video"><video src="/ourstory/plugin/swiper/img/movie_sp.mp4" playsinline muted></video></div>
+        </div>
+        <div class="cover">
+        </div>
+        <!-- pagination -->
+        <div class="swiper-pagination"></div>
+        <!-- navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+      <h3 class="c-title--3">参考サイト</h3>
+      <ul class="c-list--dot">
+        <li><a href="https://swiperjs.com/swiper-api" target="_blank">Swipte API - Swiper -</a></li>
+        <li><a href="https://into-the-program.com/swiper-play-pause-video/" target="_blank">【Swiper】スライド切り替え時に動画を自動で再生・一時停止するスライダーの作り方</a></li>
+        <li><a href="https://since-inc.jp/blog/10888" target="_blank">Swiper | スクロールして画面に現れたらスライダーを開始させる方法</a></li>
+        <li><a href="https://github.com/nuxodin/ie11CustomProperties/#css-variables-polyfill-for-ie11" target="_blank">ie11CustomProperties（cssカスタムプロパティpolyfill）</a></li>
+        <li><a href="https://web-dev.tech/front-end/javascript/swiper-scale-up-center-slide/">【Swiper】スライドを左右にはみ出させる&amp;中央のスライドを大きくする方法</a></li>
+      </ul>
+      <h3 class="c-title--3">実装の問題</h3>
+      <ul class="c-list--dot">
+        <li>centeredSlides: true,loop:trueにするとスライダー要素3つ以下の時に不具合が生じる。</li>
+        <li>windowオブジェクトのscroll()メソッドはIE11で非対応のため、polyfillを使用する必要がある。</li>
+      </ul>
+      <h3 class="c-title--3">検証環境</h3>
+      <h4 class="c-title--4">Desctop</h4>
+      <h5>Mac</h5>
+      <ul class="c-list--dot">
+        <li>chrome 111.0.5563.146</li>
+        <li>safari 16.4</li>
+      </ul>
+      <h5>Windows</h5>
+      <ul class="c-list--dot">
+        <li>chrome 111.0.5563.147</li>
+        <li>Edge 111.0.1661.62</li>
+        <li>IE11</li>
+      </ul>
+      <h4 class="c-title--4">Mobile</h4>
+      <h5>iPad</h5>
+      <ul class="c-list--dot">
+        <li>Safari 604.1</li>
+      </ul>
+      <h5>iPhone</h5>
+      <ul class="c-list--dot">
+        <li>Safari 604.1</li>
+        <li>Chrome 111.0.5563.101</li>
+      </ul>
+      <h5>Android</h5>
+      <ul class="c-list--dot">
+        <li>Chrome 81.0.4044.138 △</li>
+      </ul>
+    </main>
+    <!-- footer --> 
+    <!--#include virtual="/ourstory/common/include/footer.txt" --> 
+    <!-- footer end -->
+  <script src="/ourstory/plugin/gsap/js/smoothscroll.js"></script>
+  <script src="/ourstory/common/js/base.js"></script>
+  <script src="/ourstory/plugin/gsap/js/intersection-observer.js"></script>
+  <script src="/ourstory/plugin/swiper/js/swiper-bundle.min.js"></script>
+  <script src="/ourstory/plugin/swiper/js/ie11CustomProperties.js"></script>
+  <script src="/ourstory/plugin/swiper/js/index.js"></script>
+</body>
+</html>

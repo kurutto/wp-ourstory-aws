@@ -1,0 +1,3 @@
+    <div id="breadcrumb-box">
+      <p id="breadcrumb"><a href="/ourstory/">TOP</a> | <a href="/ourstory/#plugin-area"><em>PLUGIN</em></a></p>
+    </div>

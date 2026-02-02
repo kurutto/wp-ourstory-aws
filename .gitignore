@@ -1,0 +1,21 @@
+# Ignore manage directory except for ourstory theme
+ourstory/manage/*
+!ourstory/manage/wp-content/
+ourstory/manage/wp-content/*
+!ourstory/manage/wp-content/themes/
+ourstory/manage/wp-content/themes/*
+!ourstory/manage/wp-content/themes/ourstory/
+
+# Exclude node_modules in theme directory
+ourstory/manage/wp-content/themes/ourstory/node_modules/
+
+# Environment files
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

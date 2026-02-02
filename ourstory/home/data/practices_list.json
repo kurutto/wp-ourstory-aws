@@ -1,0 +1,49 @@
+{
+  "title": "Site Update",
+  "practices": [
+    {
+      "title": "Three.js",
+      "link": "/ourstory/practice/three/"
+    },
+    {
+      "title": "Slider",
+      "link": "/ourstory/practice/slider/"
+    },
+    {
+      "title": "Progress",
+      "link": "/ourstory/practice/progress/"
+    },
+    {
+      "title": "Canvas",
+      "link": "/ourstory/practice/canvas/"
+    },
+    {
+      "title": "YouTube API",
+      "link": "/ourstory/practice/youtube/"
+    },
+    {
+      "title": "Fetch",
+      "link": "/ourstory/practice/fetch/"
+    },
+    {
+      "title": "Cookie",
+      "link": "/ourstory/practice/cookie/"
+    },
+    {
+      "title": "Storage",
+      "link": "/ourstory/practice/storage/"
+    },
+    {
+      "title": "Module",
+      "link": "/ourstory/practice/module/"
+    },
+    {
+      "title": "Class",
+      "link": "/ourstory/practice/class/"
+    },
+    {
+      "title": "正規表現",
+      "link": "/ourstory/practice/reg_exp/"
+    }
+  ]
+}

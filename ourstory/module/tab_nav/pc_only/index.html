@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <!--#include virtual="/ourstory/common/include/gtm.txt" --> 
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <title>タブナビゲーション - PC only | Module</title>
+  <meta name="description" content="タブナビゲーションによるコンテンツ表示の実装です。">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css">
+    <link rel="stylesheet" href="/ourstory/common/css/layout.css">
+    <link rel="stylesheet" href="/ourstory/common/css/object.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="icon" href="/ourstory/common/img/favicon.ico">
+</head>
+<body class="module">
+  <!-- Google Tag Manager (noscript) -->
+  <!--#include virtual="/ourstory/common/include/gtm_noscript.txt" --> 
+  <!-- End Google Tag Manager (noscript) -->
+  <div id="stage">
+    <!-- header --> 
+    <!--#include virtual="/ourstory/common/include/header.txt" --> 
+    <!-- header end -->
+    <main>
+      <h2 class="c-title--2">タブナビゲーション <small class="c-title--2__sup">- PC only</small></h2>
+      <h3 class="c-title--3">実装</h3>
+      <div class="c-tab-nav-pc">
+        <div class="c-tab-nav-pc--tabs-container">
+          <div class="c-tab-nav-pc--tabs-wrap">
+            <ul class="c-tab-nav-pc--tabs p-tab-nav-pc--tabs">
+              <li data-target="contents1" class="c-tab-nav-pc--tab is-current"><button>tab1</button></li>
+              <li data-target="contents2" class="c-tab-nav-pc--tab"><button>tab2</button></li>
+              <li data-target="contents3" class="c-tab-nav-pc--tab"><button>tab3</button></li>
+            </ul>
+          </div>
+        </div>
+        <div class="c-tab-nav-pc--contents p-tab-nav-pc--contents">
+          <div data-id="contents1" class="c-tab-nav-pc--content is-current">
+            <h4 class="c-title--4">tab1のコンテンツ</h4>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト<br>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+          </div>
+          <div data-id="contents2" class="c-tab-nav-pc--content">
+            <h4 class="c-title--4">tab2のコンテンツ</h4>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+          </div>
+          <div data-id="contents3" class="c-tab-nav-pc--content">
+            <h4 class="c-title--4">tab3のコンテンツ</h4>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+          </div>
+        </div>
+      </div>
+      <h3 class="c-title--3">検証環境</h3>
+      <div class="c-grid -gutters -col--2@pc -col--1@sp">
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Desctop</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Mac</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.146</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">safari 16.4</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Windows</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.147</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Edge 111.0.1661.62</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Mobile</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPad</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPhone</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 111.0.5563.101</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Android</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 81.0.4044.138</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- footer --> 
+    <!--#include virtual="/ourstory/common/include/footer.txt" --> 
+    <!-- footer end -->
+  <script src="/ourstory/common/js/base.js"></script>
+  <script type="module" src="js/index.js"></script>
+</body>
+</html>

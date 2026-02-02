@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 163.23 144.43">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #243842;
+        stroke-miterlimit: 10;
+        stroke-width: 24px;
+      }
+    </style>
+  </defs>
+  <line class="cls-1" x1="0" y1="72.24" x2="144.08" y2="72.21"/>
+  <polyline class="cls-1" points="69 9.24 144.5 71.74 69 135.24"/>
+</svg>

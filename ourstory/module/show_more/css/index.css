@@ -1,0 +1,25 @@
+.c-show-more .c-show-more--body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s ease-in-out, opacity 1s ease-in-out;
+  opacity: 0;
+  background-color: white;
+}
+.c-show-more .c-show-more--body .c-show-more--body-inner {
+  overflow: hidden;
+}
+.c-show-more.is-open .c-show-more--body {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.p-open-btn {
+  display: block;
+  margin: 0 auto;
+  width: 300px;
+  padding: 1em;
+  text-align: center;
+  border: none;
+  background-color: var(--btn-bg);
+  color: var(--btn-color);
+}/*# sourceMappingURL=index.css.map */

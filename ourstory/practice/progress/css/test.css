@@ -1,0 +1,20 @@
+@charset "utf-8";
+#percent-number{
+  display: flex;
+}
+.nb-place{
+  position: relative;
+  width: 1em;
+  height: 3.4em;
+}
+  
+  /* transform: translateY(-1.7em);
+  transition: translate 1s ease-in-out; */
+
+@media print,screen and (min-width:751px){
+}
+@media print,screen and (min-width:1230px){
+}
+
+@media screen and (max-width:750px){
+}

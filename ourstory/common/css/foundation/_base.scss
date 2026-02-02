@@ -1,0 +1,101 @@
+@charset "utf-8";
+@use "../mixin" as *;
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;300;400;500;700;900&display=swap');
+:root {
+	--link-hover-color:#7c7312;
+	--btn-hover-bg: #908b3f;
+	--btn-bg:#ccc;
+	--btn-color:#fff;
+  --bg-white:#fff;
+  --txt-color-exlight:#929292;
+	--txt-color-light:#1c1c1c;
+	--txt-color-base:#0c0c0c;
+  --txt-color-dark:rgba(37,47,55,.9960784314);
+  --form-border-color:#a2a2a2;
+}
+html{
+  line-height: 1.7;
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+@media print,screen and (min-width:961px){
+:target {
+  scroll-margin-top: 100px;
+}
+}
+@media print,screen and (max-width: 960px){
+:target {
+  scroll-margin-top: 80px;
+}
+}
+@media screen and (max-width: 750px){
+:target {
+	scroll-margin-top: 60px;
+}
+}
+body{
+  font-family: 'Noto Sans JP', sans-serif;
+  font-weight: 400;
+	color: var(--txt-color-base);
+  @include media(pc) {
+    font-size: 1.6rem;
+  }
+  @include media(sp) {
+    font-size: 1.4rem;
+  }
+}
+a{
+	color: var(--txt-color-base);
+}
+/***** form *****/
+button,
+input,
+select,
+textarea {
+  -webkit-appearance: auto;
+  appearance: auto;
+  border-color:var(--form-border-color);
+  border-width: 1px;
+  padding: 7px 10px;
+  border-radius: 2px;
+  line-height: 1;
+}
+/* radio/checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+  vertical-align: initial;
+}
+/* button */
+input[type="submit"],
+input[type="reset"],
+input[type="button"] {
+  background-color: var(--btn-bg);
+  color: var(--btn-color);
+  font-size: 0.9em;
+  border-radius: 3px;
+  border-width: 0;
+}
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+input[type="button"]:hover {
+  opacity: 0.5;
+  cursor: pointer;
+}
+/***** main *****/
+main img,
+main video{
+  width: 100%;
+}
+main p{
+  line-height: 2;
+}
+main em{
+  font-weight: bold;
+  font-style:normal;
+}
+main code{
+  display: block;
+  background-color: #000;
+  color: #fff;
+  margin: 0;
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <!-- Google Tag Manager -->
+    <!--#include virtual="/ourstory/common/include/gtm.txt" -->
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8" />
+    <title>Three.js | Practice</title>
+    <meta name="description" content="Three.jsを利用した立方体操作デモです。" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css" />
+    <link rel="stylesheet" href="/ourstory/common/css/layout.css" />
+    <link rel="stylesheet" href="/ourstory/common/css/object.css" />
+    <link rel="icon" href="/ourstory/common/img/favicon.ico" />
+  </head>
+  <body class="practice">
+    <!-- Google Tag Manager (noscript) -->
+    <!--#include virtual="/ourstory/common/include/gtm_noscript.txt" -->
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- header -->
+    <!--#include virtual="/ourstory/common/include/header.txt" -->
+    <!-- header end -->
+    <main>
+      <h2 class="c-title--2 -en">Three.js</h2>
+      <p class="c-lead">
+        Three.jsを利用した立方体操作デモです。<br />マウス移動やスワイプで操作可能です。
+      </p>
+      <h3 class="c-title--3">実装</h3>
+      <div id="c-canvas-container"></div>
+      <h3 class="c-title--3">検証環境</h3>
+      <div class="c-grid -gutters -col--2@pc -col--1@sp">
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Desctop</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Mac</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">safari</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Windows</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Edge</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Mobile</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPhone</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- footer -->
+    <!--#include virtual="/ourstory/common/include/footer.txt" -->
+    <!-- footer end -->
+    <script src="/ourstory/common/js/base.js"></script>
+    <!-- 
+    r137以降、ブラウザーでGLTFLoaderなどのES6モジュールを使用するにはインポートマップが必要
+    -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.175.0/build/three.module.js"
+        }
+      }
+    </script>
+    <script type="module" src="./js/three.js"></script>
+  </body>
+</html>

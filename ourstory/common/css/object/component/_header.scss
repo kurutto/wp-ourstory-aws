@@ -1,0 +1,140 @@
+@charset "utf-8";
+@use "../../mixin" as *;
+
+.c-header-logo{
+  width: calc(6.358283vw + 71.1560694px);/*95=375a+b,150=1240a+b*/
+}
+.c-header-logo__img{
+  fill: rgba(37,47,55,1);
+  fill: #252f37fe;
+  stroke-width: 0px;
+}
+@include media(pc-m) {
+  .c-nav__btn,.c-nav__back{
+    display: none;
+  }
+  .c-nav > ul > li,
+  .c-nav > ul > li > ul{
+    display: flex;
+    align-items: center;
+  }
+  .c-nav a{
+    color: rgba(37,47,55,1);
+    color: #252f37fe;
+    padding: 10px 15px;
+    font-weight: 400;
+    font-size: 1.5rem;
+    position: relative;
+    opacity: 0.4;
+    transition: opacity .3s ease-in;
+    &:hover{
+      opacity: 1;
+    }
+  }
+  body.update .c-nav li#c-nav__update a,
+  body.practice .c-nav li#c-nav__practice a,
+  body.module .c-nav li#c-nav__module a,
+  body.plugin .c-nav li#c-nav__plugin a{
+    opacity: 1;
+  }
+}
+@include media(pc-s) {
+  .c-nav{
+    position: fixed;
+    right: -80%;
+    top: 0;
+    z-index: 998;
+    width: 80%;
+    background-color:rgba(255, 255, 255,0.9);
+    transition: right 0.5s;
+    height: 100vh;
+    padding: 80px 5% 50px;
+    &.is-active{
+      right: 0;
+    }
+    ul > li{
+      a{
+      padding: 15px;
+      display: block;
+      color: inherit;
+      border-bottom: 1px solid #c5c5c5;
+      }
+      > ul{
+      margin-left: 1em;
+      }
+    }
+  }
+  .c-nav__back{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 997;
+    width: 100%;
+    height: 100vh;
+    display: none;
+    &.open{
+      display: block;
+    }
+  }
+  .c-nav__btn{
+    display: block;
+    position: fixed;
+    top: 17px;
+    right: 15px;
+    width: 45px;
+    height: 45px;
+    overflow: hidden;
+    z-index: 999;
+    span{
+      display: block;
+      width: 35px;
+      background-color: #a9adaf;
+      height: 2px;
+      position: absolute;
+      left: 5px;
+      transition:  all 0.5s;
+      &:nth-child(1){
+        top: 14px;
+      }
+      &:nth-child(2){
+        top: 22px;
+      }
+      &:nth-child(3){
+        top: 30px;
+      }
+    }
+    &.is-open{
+      span{
+        &:nth-child(1){
+          transform: rotate(-45deg);
+          top: 22px;
+        }
+        &:nth-child(2){
+          left: 100%;
+        }
+        &:nth-child(3){
+          transform: rotate(45deg);
+          top: 22px;
+        }
+      }
+    }
+  }
+}
+@include media(pc-l) {
+  header .c-header-logo {
+    width: 150px;
+  }
+}
+@include media(sp) {
+  .c-nav__btn{
+    top: 7.5px;
+    right: calc(2.67vw - 5px);
+    span{
+      width: 35px;
+      left: 5px;
+    }
+  }
+  .c-nav{
+    padding: 65px 5% 50px;
+  }
+}

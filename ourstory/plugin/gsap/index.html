@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google Tag Manager -->
+  <!--#include virtual="/ourstory/common/include/gtm.txt" --> 
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <meta name="description" content="GSAPを使用してアニメーショを実装しました。">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GSAP | Plugin</title>
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css">
+    <link rel="stylesheet" href="/ourstory/common/css/layout.css">
+    <link rel="stylesheet" href="/ourstory/common/css/object.css">
+  <link rel="stylesheet" href="/ourstory/plugin/gsap/css/index.css">
+  <link rel="icon" href="/ourstory/common/img/favicon.ico">
+</head>
+<body class="plugin">
+  <!-- Google Tag Manager (noscript) -->
+  <!--#include virtual="/ourstory/common/include/gtm_noscript.txt" --> 
+  <!-- End Google Tag Manager (noscript) -->
+    <!-- header --> 
+    <!--#include virtual="/ourstory/common/include/header.txt" --> 
+    <!-- header end -->
+    <main>
+      <h2 class="c-title--2 -en">GSAP</h2>
+      <p class="c-lead">GSAPを使用してアニメーションを実装しました。仕様が<br class="pc-only">感覚的に分かりやすくドキュメントも充実しているので、<br class="pc-only">使いやすいツールとなっています。また広く使用されて<br class="pc-only">いるため検索で色々なサイトを参考にできます。</p>
+      <h3 class="c-title--3">実装</h3>
+      <div class="image-container" id="animation1">
+        <!--<div class="bg-box"></div>-->
+        <div class="txt-box">
+          <div class="txt-box-inner">
+          </div>
+        </div>
+        <div class="img-box">
+          <svg class="img-svg">
+            <clipPath id="sgv-path" clipPathUnits="objectBoundingBox">
+              <path class="alph_s1 alph" d="m105.37,151.5c24.08,0,36.45,14.4,36.45,39.6v4.95h-23.4v-6.53c0-11.25-4.5-15.53-12.37-15.53s-12.37,4.28-12.37,15.53c0,32.4,48.37,38.48,48.37,83.48,0,25.2-12.6,39.6-36.9,39.6s-36.9-14.4-36.9-39.6v-9.68h23.4v11.25c0,11.25,4.95,15.3,12.82,15.3s12.83-4.05,12.83-15.3c0-32.4-48.38-38.48-48.38-83.48,0-25.2,12.37-39.6,36.45-39.6Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_u alph" d="m191.1,153.3v121.5c0,11.25,4.95,15.3,12.83,15.3s12.83-4.05,12.83-15.3v-121.5h23.4v119.93c0,25.2-12.6,39.6-36.9,39.6s-36.9-14.4-36.9-39.6v-119.93h24.75Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_m1 alph" d="m320.7,265.13l16.88-111.83h34.43v157.5h-23.4v-112.95l-17.1,112.95h-23.4l-18.45-111.38v111.38h-21.6v-157.5h34.43l18.22,111.83Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_m2 alph" d="m453.68,265.13l16.88-111.83h34.43v157.5h-23.4v-112.95l-17.1,112.95h-23.4l-18.45-111.38v111.38h-21.6v-157.5h34.43l18.22,111.83Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_e alph" d="m558.97,219.68h33.98v22.5h-33.98v46.12h42.75v22.5h-67.5v-157.5h67.5v22.5h-42.75v43.87Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_r alph" d="m680.03,310.8c-1.35-4.05-2.25-6.53-2.25-19.35v-24.75c0-14.62-4.95-20.03-16.2-20.03h-8.55v64.13h-24.75v-157.5h37.35c25.65,0,36.68,11.92,36.68,36.22v12.37c0,16.2-5.18,26.78-16.2,31.95,12.38,5.18,16.43,17.1,16.43,33.53v24.3c0,7.65.22,13.28,2.7,19.13h-25.2Zm-27-135v48.38h9.68c9.23,0,14.85-4.05,14.85-16.65v-15.53c0-11.25-3.83-16.2-12.6-16.2h-11.93Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_i1 alph" d="m776.1,153.3h24.75v157.5h-24.75v-157.5Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_s2 alph" d="m863.4,151.5c24.08,0,36.45,14.4,36.45,39.6v4.95h-23.4v-6.53c0-11.25-4.5-15.53-12.37-15.53s-12.37,4.28-12.37,15.53c0,32.4,48.37,38.48,48.37,83.48,0,25.2-12.6,39.6-36.9,39.6s-36.9-14.4-36.9-39.6v-9.68h23.4v11.25c0,11.25,4.95,15.3,12.82,15.3s12.83-4.05,12.83-15.3c0-32.4-48.38-38.48-48.38-83.48,0-25.2,12.37-39.6,36.45-39.6Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_c alph" d="m142.05,473.33v20.93c0,25.2-12.6,39.6-36.9,39.6s-36.9-14.4-36.9-39.6v-81.9c0-25.2,12.6-39.6,36.9-39.6s36.9,14.4,36.9,39.6v15.3h-23.4v-16.88c0-11.25-4.95-15.53-12.83-15.53s-12.82,4.28-12.82,15.53v85.05c0,11.25,4.95,15.3,12.82,15.3s12.83-4.05,12.83-15.3v-22.5h23.4Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_o1 alph" d="m166.35,412.35c0-25.2,13.28-39.6,37.58-39.6s37.58,14.4,37.58,39.6v81.9c0,25.2-13.28,39.6-37.58,39.6s-37.58-14.4-37.58-39.6v-81.9Zm24.75,83.48c0,11.25,4.95,15.53,12.82,15.53s12.83-4.28,12.83-15.53v-85.05c0-11.25-4.95-15.53-12.83-15.53s-12.82,4.28-12.82,15.53v85.05Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_m3 alph" d="m321.15,486.38l16.88-111.83h34.43v157.5h-23.4v-112.95l-17.1,112.95h-23.4l-18.45-111.38v111.38h-21.6v-157.5h34.43l18.22,111.83Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_i2 alph" d="m401.7,374.55h24.75v157.5h-24.75v-157.5Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_n1 alph" d="m477.75,417.98v114.08h-22.28v-157.5h31.05l25.43,94.28v-94.28h22.05v157.5h-25.43l-30.83-114.08Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_g alph" d="m600.15,444.3h34.65v49.95c0,25.2-12.6,39.6-36.9,39.6s-36.9-14.4-36.9-39.6v-81.9c0-25.2,12.6-39.6,36.9-39.6s36.9,14.4,36.9,39.6v15.3h-23.4v-16.88c0-11.25-4.95-15.53-12.83-15.53s-12.82,4.28-12.82,15.53v85.05c0,11.25,4.95,15.3,12.82,15.3s12.83-4.05,12.83-15.3v-29.03h-11.25v-22.5Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_s3 alph" d="m741.45,372.75c24.08,0,36.45,14.4,36.45,39.6v4.95h-23.4v-6.53c0-11.25-4.5-15.53-12.38-15.53s-12.38,4.28-12.38,15.53c0,32.4,48.38,38.47,48.38,83.48,0,25.2-12.6,39.6-36.9,39.6s-36.9-14.4-36.9-39.6v-9.68h23.4v11.25c0,11.25,4.95,15.3,12.82,15.3s12.83-4.05,12.83-15.3c0-32.4-48.38-38.48-48.38-83.48,0-25.2,12.38-39.6,36.45-39.6Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_o2 alph" d="m801.53,412.35c0-25.2,13.28-39.6,37.58-39.6s37.58,14.4,37.58,39.6v81.9c0,25.2-13.28,39.6-37.58,39.6s-37.58-14.4-37.58-39.6v-81.9Zm24.75,83.48c0,11.25,4.95,15.53,12.82,15.53s12.83-4.28,12.83-15.53v-85.05c0-11.25-4.95-15.53-12.83-15.53s-12.82,4.28-12.82,15.53v85.05Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_o3 alph" d="m901.88,412.35c0-25.2,13.28-39.6,37.58-39.6s37.58,14.4,37.58,39.6v81.9c0,25.2-13.28,39.6-37.58,39.6s-37.58-14.4-37.58-39.6v-81.9Zm24.75,83.48c0,11.25,4.95,15.53,12.82,15.53s12.83-4.28,12.83-15.53v-85.05c0-11.25-4.95-15.53-12.83-15.53s-12.82,4.28-12.82,15.53v85.05Z" transform="scale(0.00083333,0.00148148)"/>
+              <path class="alph_n2 alph" d="m1026.3,417.98v114.08h-22.28v-157.5h31.05l25.43,94.28v-94.28h22.05v157.5h-25.43l-30.83-114.08Z" transform="scale(0.00083333,0.00148148)"/>
+            </clipPath>
+            <clipPath id="sgv-path2">
+              <circle class="sgv-circle" cy="100%" cx="0" r="0"/>
+            </clipPath>
+            <image xlink:href="img/img1.jpg" clip-path="url(#sgv-path)" width="100%" height="100%"></image>
+            <image xlink:href="img/img1.jpg" clip-path="url(#sgv-path2)" width="100%" height="100%"></image>
+          </svg>
+        </div>
+      </div>
+      <h4 class="appear-separately" id="animation2">
+        <span class="letter1">I</span><span class="letter1">n</span><span class="letter1">v</span><span class="letter1">o</span><span class="letter1">k</span><span class="letter1">e</span><span class="letter1">&nbsp;</span><span class="letter1">y</span><span class="letter1">o</span><span class="letter1">u</span><span class="letter1">r</span><span class="letter1">&nbsp;</span><span class="letter1">s</span><span class="letter1">e</span><span class="letter1">n</span><span class="letter1">s</span><span class="letter1">e</span><span class="letter1">s</span><br><span class="letter2">i</span><span class="letter2">n</span><span class="letter2">&nbsp;</span><span class="letter2">t</span><span class="letter2">h</span><span class="letter2">i</span><span class="letter2">s</span><span class="letter2">&nbsp;</span><span class="letter2">s</span><span class="letter2">u</span><span class="letter2">m</span><span class="letter2">m</span><span class="letter2">e</span><span class="letter2">r</span>
+      </h4>
+      <p class="fade-in">特別な体験はきっとその場限りで終わらない。<br><span class="line">それは日常にそっと力を与えてくれる</span></p>
+      <p class="fade-in">いつもとは違う場所に足を運んだり、気になりながら諦めていたことに挑戦したり、<br class="br1">少しおもいきって、そんな夏にするのも良いかもしれない。</p>
+      <h3 class="c-title--3">参考サイト</h3>
+      <ul class="c-link-list">
+        <li><a href="https://www.youtube.com/watch?v=PngrW895kCE" target="_blank">【GSAP】TweenMaxとTimelineMaxを使ったCSSアニメーション</a></li>
+        <li><a href="https://greensock.com/docs/" target="_blank">Green Sock DOCS</a></li>
+        <li><a href="https://www.smashingmagazine.com/2021/07/dynamic-header-intersection-observer/" target="_blank">Intersection Observer を使用した動的ヘッダーの構築</a></li>
+        <li><a href="https://qiita.com/Michinosuke/items/aa73fbd207d43d77e2f5" target="_blank">切り抜く要素のサイズに合わせてSVGでclip-pathする</a></li>
+      </ul>
+      <h3 class="c-title--3">実装の問題</h3>
+      <ul class="c-list--dot">
+        <li>windowオブジェクトのscroll()メソッドはIE11で非対応のため、polyfillを使用する必要がある。</li>
+        <li>Edgeでは"threshold:1.0"にすると表示されなくなったため、rootMarginで調整。</li>
+        <li>IE11ではSGVのアニメーションはサポートされていない（<a href="https://caniuse.com/?search=svg">"Partial support in IE9-11 refers to not supporting animations."</a>）</li>
+        <li>Android Chromeの古いバージョンではloadイベントと画像要素のサイズ取得に問題があり、意図しないタイミングでintersection observer が発火してしまう。</li>
+      </ul>
+      <h3 class="c-title--3">検証環境</h3>
+      <div class="c-grid -gutters -col--2@pc -col--1@sp">
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Desctop</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Mac</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.146</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">safari 16.4</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Windows</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">chrome 111.0.5563.147</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Edge 111.0.1661.62</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">IE11</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="c-table-box">
+          <h4 class="c-table-box__head">Mobile</h4>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPad</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">iPhone</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Safari 604.1</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 111.0.5563.101</div>
+                <div class="c-table-box__td -w10 u-text--center">○</div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box__tr">
+            <h5 class="c-table-box__th -w30">Android</h5>
+            <div class="c-table-box__tr">
+              <div class="c-table-box__tr">
+                <div class="c-table-box__td -w60">Chrome 81.0.4044.138</div>
+                <div class="c-table-box__td -w10 u-text--center">△</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- footer --> 
+    <!--#include virtual="/ourstory/common/include/footer.txt" --> 
+    <!-- footer end -->
+  <script src="/ourstory/plugin/gsap/js/smoothscroll.js"></script>
+  <script src="/ourstory/common/js/base.js"></script>
+  <script src="/ourstory/plugin/gsap/js/gsap.min.js"></script>
+  <script src="/ourstory/plugin/gsap/js/intersection-observer.js"></script>
+  <script src="/ourstory/plugin/gsap/js/index.js"></script>
+</body>
+</html>

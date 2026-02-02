@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <!-- Google Tag Manager -->
+    <!--#include virtual="/ourstory/common/include/gtm.txt" --> 
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8">
+    <title>Parallax - translateZ | Module</title>
+    <meta name="description" content="パララックスの効果を実装しました。">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/ourstory/common/css/foundation.css">
+      <link rel="stylesheet" href="/ourstory/common/css/layout.css">
+      <link rel="stylesheet" href="/ourstory/common/css/object.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="icon" href="/ourstory/common/img/favicon.ico">
+  </head>
+  <body class="module">
+    <!-- Google Tag Manager (noscript) -->
+    <!--#include virtual="/ourstory/common/include/gtm_noscript.txt" --> 
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- header --> 
+    <!--#include virtual="/ourstory/common/include/header.txt" --> 
+    <!-- header end -->
+    <main>
+      <h2 class="c-title--2 -en">Parallax <small class="c-title--2__sup">- translateZ</small></h2>
+        <p class="c-lead u-text--center@sp">translateZを利用したパララックス効果の<br class="u-pc-only">実装です。JSは使用していません。</p>
+        <h3 class="c-title--3">実装</h3>
+        <div class="c-parallax-translate-z p-box">
+          <div class="c-parallax-translate-z--150 p-bg"><img src="/ourstory/module/parallax/img/autumn1.jpg"></div>
+          <div class="c-parallax-translate-z--0 p-title">パララックスについて</div>
+          <div class="c-parallax-translate-z--100@pc c-parallax-translate-z--0@sp p-txt">パララックス（英：parallax）とは視差を意味します。異なる二地点の位置の違いによって起こる視覚的な差異の事で、Webデザインにおいては、スクロール時に要素間の速度に変化をつけて遠近感を表すなどの手法で取り入れられています。</div>
+        </div>
+        <h3 class="c-title--3">参考サイト</h3>
+        <ul class="c-link-list">
+          <li><a href="https://engineering.linecorp.com/ja/blog/parallx-implemented-2023-line-points" target="_blank">2023年にパララックスをCSS、JS、Vue3で実装！LINEポイント10周年記念サイトの実装例</a></li>
+          <li><a href="https://lab.syncer.jp/Web/JavaScript/Snippet/10/" target="_blank">要素の位置座標を取得する方法</a></li>
+          <li><a href="https://www.casleydi.com/blog/engineer/283/" target="_blank">HTMLとCSSでパララックスページを作ってみよう</a></li>
+          <li><a href="https://enishida-web.com/archives/11" target="_blank">【GSAP】ScrollTriggerを複数設定する方法！同じアニメーションを効率よく扱う技をご提案</a></li>
+        </ul>
+        <h3 class="c-title--3">実装の問題</h3>
+        <ul class="c-list--dot">
+          <li>iOSで背景画像にscaleで拡大しているためと思われる余白ができる。</li>
+        </ul>
+        <h3 class="c-title--3">検証環境</h3>
+        <div class="c-grid -gutters -col--2@pc -col--1@sp">
+          <div class="c-table-box">
+            <h4 class="c-table-box__head">Desctop</h4>
+            <div class="c-table-box__tr">
+              <h5 class="c-table-box__th -w30">Mac</h5>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__tr">
+                  <div class="c-table-box__td -w60">chrome 111.0.5563.146</div>
+                  <div class="c-table-box__td -w10 u-text--center">○</div>
+                </div>
+                <div class="c-table-box__tr">
+                  <div class="c-table-box__td -w60">safari 16.4</div>
+                  <div class="c-table-box__td -w10 u-text--center">○</div>
+                </div>
+              </div>
+            </div>
+            <div class="c-table-box__tr">
+              <h5 class="c-table-box__th -w30">Windows</h5>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__tr">
+                  <div class="c-table-box__td -w60">chrome 111.0.5563.147</div>
+                  <div class="c-table-box__td -w10 u-text--center">○</div>
+                </div>
+                <div class="c-table-box__tr">
+                  <div class="c-table-box__td -w60">Edge 111.0.1661.62</div>
+                  <div class="c-table-box__td -w10 u-text--center">○</div>
+                </div>
+                <div class="c-table-box__tr">
+                  <div class="c-table-box__td -w60">IE11</div>
+                  <div class="c-table-box__td -w10 u-text--center">×</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="c-table-box">
+            <h4 class="c-table-box__head">Mobile</h4>
+            <div class="c-table-box__tr">
+              <h5 class="c-table-box__th -w30">iPad</h5>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__tr">
+                  <div class="c-table-box__td -w60">Safari 604.1</div>
+                  <div class="c-table-box__td -w10 u-text--center">○</div>
+                </div>
+              </div>
+            </div>
+            <div class="c-table-box__tr">
+              <h5 class="c-table-box__th -w30">iPhone</h5>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__tr">
+                  <div class="c-table-box__td -w60">Safari 604.1</div>
+                  <div class="c-table-box__td -w10 u-text--center">○</div>
+                </div>
+                <div class="c-table-box__tr">
+                  <div class="c-table-box__td -w60">Chrome 111.0.5563.101</div>
+                  <div class="c-table-box__td -w10 u-text--center">○</div>
+                </div>
+              </div>
+            </div>
+            <div class="c-table-box__tr">
+              <h5 class="c-table-box__th -w30">Android</h5>
+              <div class="c-table-box__tr">
+                <div class="c-table-box__tr">
+                  <div class="c-table-box__td -w60">Chrome 81.0.4044.138</div>
+                  <div class="c-table-box__td -w10 u-text--center">○</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </main>
+    <!-- footer --> 
+    <!--#include virtual="/ourstory/common/include/footer.txt" --> 
+    <!-- footer end -->
+    <script src="/ourstory/common/js/base.js"></script>
+  </body>
+</html>

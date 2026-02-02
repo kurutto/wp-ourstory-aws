@@ -1,0 +1,20 @@
+    <header>
+      <h1 id="logo"><a href="/ourstory/"><img src="/ourstory/common/img/logo.svg" alt="Our Story"></a></h1>
+      <nav id="global-nav">
+        <ul>
+          <li><a href="/ourstory/">TOP</a>
+            <ul>
+              <li><a href="/ourstory/#site-update-area">Site Update</a></li>
+              <li><a href="/ourstory/#module-area">Module</a></li>
+              <li><a href="/ourstory/#practice-area">Practice</a></li>
+              <li><a href="/ourstory/#plugin-area">Plugin</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div id="nav-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>

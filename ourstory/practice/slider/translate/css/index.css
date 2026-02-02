@@ -1,0 +1,42 @@
+@charset "utf-8";
+
+:root{
+  --100vw: 100vw;
+  --px-width:calc(tan(atan2(var(--100vw), 1px)));
+  --item-count:7;/*スライダーの要素数をセット*/
+  --item-surplus:4;/*余剰スライダー数をセット*/
+  --item-width:clamp(350px , calc(-0.01818182px * var(--px-width) + 382.81814px), 360px);
+  --item-margin:calc(var(--item-width) * 0.1);
+}
+@property --100vw {
+  syntax: "<length>";
+  initial-value: 0px;
+  inherits: false;
+}
+.slider{
+  width: 100%;
+  overflow: hidden;
+}
+.slider-inner{
+  display: flex;
+  width: calc(var(--item-width) * (var(--item-count) + var(--item-surplus)) + var(--item-margin) * (var(--item-count) + var(--item-surplus)));
+
+  animation:slider-animation calc(var(--item-count) * 6s) linear infinite;
+}
+.slider-item{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(var(--item-width) * 0.3);
+  width: var(--item-width);
+  background-color: aquamarine;
+  margin-right: var(--item-margin);
+}
+@keyframes slider-animation {
+  0%{
+    translate: 0 0;
+  }
+  100%{
+    translate:calc(((var(--item-width) + var(--item-margin)) * var(--item-count)) * (-1)) 0;
+  }
+}

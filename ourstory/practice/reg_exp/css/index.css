@@ -1,0 +1,37 @@
+@charset "utf-8";
+
+main .form-list dl{
+  margin-bottom: 5px;
+}
+main .form-list dt{
+  margin-bottom: 5px;
+}
+main .form-list dd{
+  margin-bottom: 10px;
+}
+main .form-btn{
+  margin-top: 20px;
+}
+.alart,
+.alart-required{
+  color: brown;
+}
+main p.alart + p.alart-required,
+main p.alart-required + p.alart{
+  margin-top: 0;
+}
+.required-mark{
+  font-weight: normal;
+  padding-left: 5px;
+}
+.check-tel1,.check-tel2,.check-tel3{
+  max-width: 25%;
+}
+main p#confirm{
+  margin-top: 1em;
+}
+@media print, screen and (min-width: 751px){
+  main p#confirm{
+    margin-top: 20px;
+  }
+}

@@ -1,0 +1,31 @@
+@charset "utf-8";
+::-webkit-scrollbar {
+  display: none;
+  -webkit-appearance: none;
+}
+body{
+  position: relative;
+}
+#viewport{
+  z-index: 100;
+  position: sticky;
+  top: 0;
+  border: solid 1px #000;
+}
+#scroll{
+  z-index: -1;
+}
+.contents-box{
+  z-index: -1;
+  height: 100vh;
+  width: 100vw;
+}
+#contents1{
+  background-color: antiquewhite;
+}
+#contents2{
+  background-color: aqua;
+}
+#contents3{
+  background-color: aquamarine;
+}

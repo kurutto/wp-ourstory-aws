@@ -1,0 +1,12 @@
+@charset "utf-8";
+
+.space-box{
+  height: 50vh;
+}
+
+.in-page-link > li{
+  display: inline-block;
+}
+.in-page-link > li + li{
+  margin-left: 1em;
+}

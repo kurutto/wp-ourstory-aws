@@ -1,0 +1,32 @@
+{
+  "iwagaki":{
+    "title" : "岩ガキ会席宿泊プランLP",
+    "img" : "img/case/wd01.webp",
+    "url" : "https://www.ginpaso.co.jp/plans/iwagaki/",
+    "description" : "構成 / ライティング / デザイン / コーディング"
+  },
+  "hp":{
+    "title" : "銀波荘HPスマホ版",
+    "img" : "img/case/wd02.jpg",
+    "url" : "https://www.ginpaso.co.jp/plans/iwagaki/",
+    "description" : "構成 / ライティング / デザイン / コーディング"
+  },
+  "hotaru":{
+    "title" : "ホタル鑑賞宿泊プランLP",
+    "img" : "img/case/wd03.jpg",
+    "url" : "https://www.ginpaso.co.jp/plans/hotaru/",
+    "description" : "構成 / ライティング / デザイン / コーディング"
+  },
+  "umihotaru":{
+    "title" : "海ホタル鑑賞宿泊プランLP",
+    "img" : "img/case/wd04.jpg",
+    "url" : "https://www.ginpaso.co.jp/plans/umihotaru/",
+    "description" : "構成 / ライティング / デザイン / コーディング"
+  },
+  "banner":{
+    "title" : "バナー",
+    "img" : "img/case/wd05.jpg",
+    "url" : "https://www.ginpaso.co.jp/plans/umihotaru/",
+    "description" : "デザイン"
+  }
+}

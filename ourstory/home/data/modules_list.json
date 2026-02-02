@@ -1,0 +1,37 @@
+{
+  "title": "Module",
+  "modules": [
+    {
+      "title": "YouTube - Modal",
+      "link": "/ourstory/module/youtube/modal/"
+    },
+    {
+      "title": "Show More",
+      "link": "/ourstory/module/show_more/"
+    },
+    {
+      "title": "Parallax",
+      "link": "/ourstory/module/parallax/"
+    },
+    {
+      "title": "タブナビゲーション",
+      "link": "/ourstory/module/tab_nav/"
+    },
+    {
+      "title": "User Agent 判定",
+      "link": "/ourstory/module/ua/"
+    },
+    {
+      "title": "Modal - bubbling",
+      "link": "/ourstory/module/modal_bubbling/"
+    },
+    {
+      "title": "Modal",
+      "link": "/ourstory/module/modal/"
+    },
+    {
+      "title": "Fade In",
+      "link": "/ourstory/module/intersection_observer/"
+    }
+  ]
+}

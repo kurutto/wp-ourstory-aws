@@ -1,0 +1,11 @@
+.c-show-more{
+  .c-show-more--body{
+    height:0;
+    opacity: 0;
+    overflow: hidden;
+    &-inner{
+      display: none;
+      border: solid 1px transparent;
+    }
+  }
+}
